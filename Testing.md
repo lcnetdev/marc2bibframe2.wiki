@@ -1,3 +1,6 @@
+## Dependencies
+* [XSpec](https://github.com/xspec/xspec)
+
 ## Testing
 Each of the specification documents in the
 [specifications](http://www.loc.gov/bibframe/mtbf/) is represented in
@@ -16,3 +19,5 @@ the command (for Mac OS or Linux):
     xspec.sh test/marc2bibframe2.xspec
 
 Test reports will be output in the test/xspec directory.
+
+Xspec is also integrated in the Oxygen XML editor, and tests can be run within Oxygen.
