@@ -17,7 +17,7 @@ The command line utility supports conversion from marc to bibframe, which is doc
 (using $MARCEDIT_PATH as an environmental variable)
 ```> $MARCEDIT_PATH/MarcEdit -s z3950.mrc -d z3950bibframe2 -bibframe```
 
-Optional options for conversions:
+Optional options for conversions:  
 -idfield: Pairs with the bibframe conversion, sets the id field.  Defaults to 001.  Can be a field and subfield combination: i.e.: 035$a  
 -baseuri: Pairs with the bibframe conversion, sets the base uri.  Defaults to example.com  
 -output:  Pairs with the bibframe conversion, sets schema output. Valid values: rdfxml  
