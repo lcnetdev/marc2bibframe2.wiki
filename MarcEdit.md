@@ -10,13 +10,13 @@ MarcNext has been updated to support conversion from MARC to Bibframe 2.0.
 
 The command line utility supports conversion from marc to bibframe.
 
-''Windows''
+**Windows**
 ```> cmarcedit.exe -s z3950.mrc -d z3950bibframe2 - bibframe```
 
-''Mac''
+**Mac**
 ```> MarcEdit -s z3950.mrc -d z3950bibframe2 - bibframe```
 
-''MarcTools''
+###MarcTools
 
 Similar to the xsltproc instructions, the marc2bibframe2 stylesheet can be integrated as one of the XML functions in MarcTools. The stylesheet is packaged with MarcEdit {install directory}\xslt\bibframe2\marc2bibframe2.xsl.
 
