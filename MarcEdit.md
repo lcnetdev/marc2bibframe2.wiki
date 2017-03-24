@@ -11,10 +11,10 @@ MarcNext has been updated to support conversion from MARC to Bibframe 2.0.
 The command line utility supports conversion from marc to bibframe.
 
 **Windows**
-```> cmarcedit.exe -s z3950.mrc -d z3950bibframe2 - bibframe```
+```> cmarcedit.exe -s z3950.mrc -d z3950bibframe2 -bibframe```
 
 **Mac**
-```> MarcEdit -s z3950.mrc -d z3950bibframe2 - bibframe```
+```> MarcEdit -s z3950.mrc -d z3950bibframe2 -bibframe```
 
 ### MarcTools
 
