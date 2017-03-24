@@ -1,8 +1,27 @@
-##Yaz
+## Yaz
+The retrieval tool in YAZ is driven by an XML configuration,
+documented in the
+[YAZ User's Guide and Reference](http://www.indexdata.com/yaz/doc/tools.retrieval.html).
 
-##Metaproxy
+Yaz can be installed from a package manager and the basic method for running a static conversion is using rdf-lookup
 
-## Active record conversion
+### Static Conversion
+The retrieval tool in YAZ is driven by an XML configuration,
+documented in the
+[YAZ User's Guide and Reference](http://www.indexdata.com/yaz/doc/tools.retrieval.html).
+The YAZ conversion for RDF/XML is called `rdf-lookup`, and the static
+configuration looks like this:
+
+
+```xml
+<backend syntax="xml" name="rdf-lookup">
+  <xslt stylesheet="xsl/marc2bibframe2.xsl"/>
+  </rdf-lookup>
+</backend>
+```
+yaz-record-conv record-conv.xml test/data/marc.xml
+
+## Active conversion
 
 Active conversion of records - resolving URIs for elements of the
 RDF/XML output from authoritative sources, like the Library of Congress
@@ -72,32 +91,3 @@ configuration.
 In addition, we have provided a Vagrantfile and Ansible playbook to
 build a local Metaproxy VM using VirtualBox for testing, available in
 the [deploy](deploy) directory.
-
-## Known issues
-- Dealing with punctuation embedded in cataloged bibliographic
-  records is an inexact science. The specifications address this issue
-  very minimally. Some attempt has been made to do a reasonable amount
-  of punctuation handling. In general, for rdfs:label elements,
-  punctuation is left in place as it is found in the source
-  record. For other data elements, an attempt is made to strip end
-  punctuation where appropriate.
-
-- The handling of alternative scripts through the MARC subfield 6 and
-  data field 880 is done by processing 880 tags as if they were the
-  source tag - so a data field like:
-
-  ```xml
-  <datafield ind1="0" ind2=" " tag="880">
-    <subfield code="6">130-01/(3</subfield>
-    <subfield code="a">ملحمة دانيال</subfield>
-  </datafield>
-  ```
-
-  Is processed as though it was a MARC data field 130. No attempt is
-  made to link the subfield 6 of the source tag with the appropriate 880.
-
-- `bf:hasItem` properties and `bf:Item` elements can be created by
-  several MARC data fields. It is not always clear whether the
-  data fields in the record refer to the same item, or to different
-  items held by different institutions. This will likely result in the
-  creation of separate `bf:Item` elements that need to be collapsed.
