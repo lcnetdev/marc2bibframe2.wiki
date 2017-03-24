@@ -24,7 +24,7 @@ The command line utility supports conversion from marc to bibframe, which is doc
 
 **Example**
 
-```cmarcedit.exe -s z3950.mrc -d z3950bibframe2 -bibframe -idfield 010$a -baseuri http://bibframe.example.org -output rdfxml```
+```> cmarcedit.exe -s z3950.mrc -d z3950bibframe2 -bibframe -idfield 010$a -baseuri http://bibframe.example.org -output rdfxml```
 
 ### MarcTools
 
