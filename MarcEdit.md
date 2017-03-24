@@ -16,7 +16,7 @@ The command line utility supports conversion from marc to bibframe.
 **Mac**
 ```> MarcEdit -s z3950.mrc -d z3950bibframe2 - bibframe```
 
-###MarcTools
+### MarcTools
 
 Similar to the xsltproc instructions, the marc2bibframe2 stylesheet can be integrated as one of the XML functions in MarcTools. The stylesheet is packaged with MarcEdit {install directory}\xslt\bibframe2\marc2bibframe2.xsl.
 
