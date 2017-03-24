@@ -1,5 +1,5 @@
 ## MarcEdit
-* [Ansible](https://www.ansible.com) /
+
 The current release of [MarcEdit 6.2](http://marcedit.reeset.net/) supports [Bibframe 2.0](http://blog.reeset.net/archives/2086) in three different ways.
 
 ### MarcNext
