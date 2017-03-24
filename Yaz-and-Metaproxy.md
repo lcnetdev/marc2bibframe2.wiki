@@ -12,14 +12,16 @@ documented in the
 The YAZ conversion for RDF/XML is called `rdf-lookup`, and the static
 configuration looks like this:
 
-
 ```xml
 <backend syntax="xml" name="rdf-lookup">
   <xslt stylesheet="xsl/marc2bibframe2.xsl"/>
   </rdf-lookup>
 </backend>
 ```
-yaz-record-conv record-conv.xml test/data/marc.xml
+
+With this configuration saved as record-conv.xml, you could perform an active conversion of a MARCXML file using the yaz-record-conv utility:
+
+```yaz-record-conv record-conv.xml test/data/marc.xml```
 
 ## Active conversion
 
@@ -67,9 +69,9 @@ From the YAZ User's Guide:
 With this configuration saved as record-conv.xml, you could perform an
 active conversion of a MARCXML file using the
 [yaz-record-conv](http://www.indexdata.com/yaz/doc/yaz-record-iconv.html)
-utility like so:
+utility:
 
-    yaz-record-conv record-conv.xml test/data/marc.xml
+```yaz-record-conv record-conv.xml test/data/marc.xml```
 
 The rdf-lookup conversion support was first introduced in YAZ v5.19.0.
 YAZ 5.20.0 provided a significant performance improvement for HEAD
