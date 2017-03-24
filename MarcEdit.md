@@ -28,5 +28,5 @@ The command line utility supports conversion from marc to bibframe, which is doc
 
 ### MarcTools
 
-Similar to the xsltproc instructions, the marc2bibframe2 stylesheet can be integrated as one of the XML functions in MarcTools. The stylesheet is packaged with MarcEdit {install directory}\xslt\bibframe2\marc2bibframe2.xsl.
+Similar to the xsltproc instructions, the marc2bibframe2 stylesheet can be integrated as one of the XML functions in MarcTools. The stylesheet is packaged with MarcEdit, located in %MARCEDIT_INSTALL_DIR\xslt\bibframe2\marc2bibframe2.xsl.
 
