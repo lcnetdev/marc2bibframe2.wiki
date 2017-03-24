@@ -8,13 +8,19 @@ MarcNext has been updated to support conversion from MARC to Bibframe 2.0.
 
 ### Command line
 
-The command line utility supports conversion from marc to bibframe.
+The command line utility supports conversion from marc to bibframe, which is documented [here](http://marcedit.reeset.net/cmarcedit-exe-using-the-command-line)
 
 **Windows**
 ```> cmarcedit.exe -s z3950.mrc -d z3950bibframe2 -bibframe```
 
 **Mac**
-```> MarcEdit -s z3950.mrc -d z3950bibframe2 -bibframe```
+(using $MARCEDIT_PATH as an environmental variable)
+```> $MARCEDIT_PATH/MarcEdit -s z3950.mrc -d z3950bibframe2 -bibframe```
+
+Options for conversion: [-baseuri] [-idfield] [-output]   
+
+**Windows**
+```cmarcedit.exe -s z3950.mrc -d z3950bibframe2 -bibframe -idfield 010$a -baseuri http://bibframe.example.org -output rdfxml```
 
 ### MarcTools
 
