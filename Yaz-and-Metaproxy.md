@@ -1,3 +1,13 @@
+## Dependencies
+
+* [Ansible](https://www.ansible.com) /
+  [Vagrant](https://www.vagrantup.com) /
+  [VirtualBox](https://www.virtualbox.org) for building a local VM
+  Metaproxy server
+* [Metaproxy](http://www.indexdata.com/metaproxy) for Metaproxy
+  integration
+* [YAZ](http://www.indexdata.com/yaz) v5.20.0 or higher for active conversion
+
 ## Yaz
 The retrieval tool in YAZ is driven by an XML configuration,
 documented in the
